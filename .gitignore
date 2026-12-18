@@ -4,10 +4,13 @@ node_modules/
 # Build output
 dist/
 
-# Generated demo data
+# Generated demo data (all output directories)
+centry-mock-output/
 demo-data/
 test-output*/
 *.xlsx
+*.csv
+*.sql
 
 # IDE
 .vscode/
