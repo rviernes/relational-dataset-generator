@@ -1,0 +1,14 @@
+{
+  "industry": "sari-sari",
+  "scale": "large",
+  "seed": 1234,
+  "generatedAt": "2026-12-18T02:05:54.876Z",
+  "businessName": "Aling Nena's Sari-sari Store",
+  "entityCounts": {
+    "suppliers": 81,
+    "products": 3908,
+    "customers": 1195,
+    "sales": 378072,
+    "saleItems": 1040406
+  }
+}

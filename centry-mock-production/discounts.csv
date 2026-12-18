@@ -1,0 +1,12 @@
+id,name,value,type,scope,code,requiredfield,istaxexempt,sourceid
+1,Senior Citizen Discount,20,Percentage,Order,SC,"Name, ID#, TIN",1,f4780deb-9f7f-4276-9f12-047d462ea23f
+2,PWD,20,Percentage,Order,PWD,"Name, ID#, TIN",1,143e66a8-dabc-4c86-b0d7-7bce75367409
+3,Solo Parent Discount,10,Percentage,Order,SP,"Name, ID#, TIN, Child's name, Age",1,76898819-3d82-496b-a7eb-c0193eef7ec8
+4,NAAC,20,Percentage,Order,NAAC,"Name, ID#, PNSTM ID No",0,b5a0d09b-1e30-4d57-a42a-8e32733b5afe
+5,Student Discount,10,Percentage,Order,STUD,Student ID,1,1f98014f-b548-404f-9d28-f8164731d2ee
+6,Birthday Discount,15,Percentage,Order,BDAY,Birth Certificate/ID,1,7b32c1e0-2fcd-447f-b84d-487cdea1bcae
+7,Loyalty Member,5,Percentage,Order,LOYAL,Loyalty Card,0,7f12bc29-a6da-4888-a3f9-9be361261012
+8,Early Bird,10,Percentage,Order,EARLY,Before 10 AM,0,604f83c2-d936-4920-ac78-080934edab6a
+9,Group Discount 10+,10,Percentage,Order,GRP10,Min 10 pax,0,c4e97b79-16f0-4356-a93b-abc3c509be25
+10,Fixed Amount Off,50,Fixed,Order,FIXED50,Min 500 purchase,0,ee5b5e61-afae-499a-901e-dc3ed067fa23
+11,Free Delivery,0,FreeDelivery,Order,FREEDEL,Min 300 purchase,0,9a62054e-c670-4c8a-be1a-0b1674221585
